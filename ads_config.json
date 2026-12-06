@@ -1,21 +1,43 @@
 {
   "config_version": 1,
   "ads_enabled": true,
-  "interstitial": {
-    "enabled": true,
-    "click_threshold": 3
-  },
-  "native": {
-    "enabled": true
-  },
-  "app_open": {
-    "enabled": true,
-    "cooldown_seconds": 60
-  },
-  "rewarded": {
-    "enabled": true
-  },
-  "banner": {
-    "enabled": false
+  "admob": {
+    "app_id": "ca-app-pub-7512701577914299~1067328135",
+    "interstitial": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7512701577914299/2969321330",
+      "click_threshold": 3,
+      "cooldown_seconds": 60,
+      "natural_transitions_only": true
+    },
+    "native": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7512701577914299/8719596604",
+      "placements": {
+        "home": true,
+        "explore": true,
+        "progress": true,
+        "settings": true,
+        "tool_details": true,
+        "more_tools": true,
+        "setup": true,
+        "results": true
+      }
+    },
+    "app_open": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7512701577914299/8967008616",
+      "cooldown_seconds": 60,
+      "cold_start": true,
+      "resume": false
+    },
+    "rewarded": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-7512701577914299/2449701725"
+    },
+    "banner": {
+      "enabled": false,
+      "ad_unit_id": ""
+    }
   }
 }
