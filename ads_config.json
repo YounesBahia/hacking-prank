@@ -1,0 +1,21 @@
+{
+  "config_version": 1,
+  "ads_enabled": true,
+  "interstitial": {
+    "enabled": true,
+    "click_threshold": 3
+  },
+  "native": {
+    "enabled": true
+  },
+  "app_open": {
+    "enabled": true,
+    "cooldown_seconds": 60
+  },
+  "rewarded": {
+    "enabled": true
+  },
+  "banner": {
+    "enabled": false
+  }
+}
