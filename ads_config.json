@@ -7,7 +7,7 @@
       "enabled": true,
       "ad_unit_id": "ca-app-pub-7512701577914299/2969321330",
       "click_threshold": 2,
-      "cooldown_seconds": 60,
+      "cooldown_seconds": 10,
       "natural_transitions_only": true
     },
     "native": {
