@@ -27,7 +27,7 @@
     "app_open": {
       "enabled": true,
       "ad_unit_id": "ca-app-pub-7512701577914299/8967008616",
-      "cooldown_seconds": 60,
+      "cooldown_seconds": 20,
       "cold_start": true,
       "resume": false
     },
